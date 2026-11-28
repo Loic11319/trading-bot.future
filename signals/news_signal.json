@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-11-28T05:49:21+00:00",
-  "headline_count": 1,
-  "avg_score": 0.0,
+  "updated_utc": "2026-11-28T14:38:45+00:00",
+  "headline_count": 10,
+  "avg_score": 0.099,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "The Iran war could shatter rising expectations of surplus oil supply in coming months"
+  ]
 }

@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-11-29T13:49:39+00:00",
-  "headline_count": 7,
-  "avg_score": 0.012,
+  "updated_utc": "2026-11-29T14:38:56+00:00",
+  "headline_count": 10,
+  "avg_score": 0.067,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "A stock-market bottom could be forming — but the Fed remains a wild card"
+  ]
 }

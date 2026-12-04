@@ -1,11 +1,12 @@
 {
-  "updated_utc": "2026-12-03T18:50:30+00:00",
-  "headline_count": 35,
-  "avg_score": -0.013,
+  "updated_utc": "2026-12-04T18:39:33+00:00",
+  "headline_count": 32,
+  "avg_score": -0.055,
   "mood": "neutral",
   "caution": true,
   "event_headlines": [
-    "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
-    "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S."
+    "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+    "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "Trump says he received phone call from Warsh ahead of Fed meeting"
   ]
 }

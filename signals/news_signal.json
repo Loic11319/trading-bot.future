@@ -1,11 +1,8 @@
 {
-  "updated_utc": "2026-12-06T16:52:59+00:00",
-  "headline_count": 14,
-  "avg_score": 0.138,
+  "updated_utc": "2026-12-07T04:15:36+00:00",
+  "headline_count": 10,
+  "avg_score": 0.005,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-    "U.S. dollar rally faces a major test as the Fed and a key inflation report loom"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

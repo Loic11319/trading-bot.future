@@ -1,11 +1,8 @@
 {
-  "updated_utc": "2026-12-07T15:56:21+00:00",
-  "headline_count": 27,
-  "avg_score": -0.005,
+  "updated_utc": "2026-12-08T04:49:15+00:00",
+  "headline_count": 14,
+  "avg_score": -0.071,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "Buy any dip following the Fed meeting: The market has already done the central bank’s job, analyst says",
-    "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

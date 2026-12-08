@@ -1,8 +1,14 @@
 {
-  "updated_utc": "2026-12-08T04:49:15+00:00",
-  "headline_count": 14,
-  "avg_score": -0.071,
+  "updated_utc": "2026-12-08T16:10:56+00:00",
+  "headline_count": 29,
+  "avg_score": -0.072,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+    "Peterson: Why this could be the last boring Fed meeting",
+    "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began"
+  ]
 }

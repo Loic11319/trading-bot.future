@@ -1,11 +1,12 @@
 {
-  "updated_utc": "2026-12-09T01:51:14+00:00",
-  "headline_count": 26,
-  "avg_score": -0.072,
+  "updated_utc": "2026-12-09T14:09:51+00:00",
+  "headline_count": 28,
+  "avg_score": 0.091,
   "mood": "neutral",
   "caution": true,
   "event_headlines": [
-    "Investors are anxious ahead of the Federal Reserve’s interest-rate decision. These charts show why.",
-    "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict"
+    "Why the Dow and S&P 500 are on ‘death cross’ watch on Fed decision day",
+    "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "Weekly mortgage demand stalls ahead of Fed interest rate decision"
   ]
 }

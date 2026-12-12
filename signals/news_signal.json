@@ -1,14 +1,8 @@
 {
-  "updated_utc": "2026-12-10T20:51:33+00:00",
-  "headline_count": 31,
-  "avg_score": -0.073,
+  "updated_utc": "2026-12-12T03:56:00+00:00",
+  "headline_count": 13,
+  "avg_score": -0.043,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
-    "Fed rate hikes are flattening the yield curve again. Could a recession warning be next?",
-    "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-    "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

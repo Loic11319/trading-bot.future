@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-12T03:56:00+00:00",
-  "headline_count": 13,
-  "avg_score": -0.043,
+  "updated_utc": "2026-12-12T19:17:14+00:00",
+  "headline_count": 16,
+  "avg_score": -0.091,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling"
+  ]
 }

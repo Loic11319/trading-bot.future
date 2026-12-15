@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-14T12:10:59+00:00",
-  "headline_count": 18,
-  "avg_score": 0.126,
+  "updated_utc": "2026-12-15T10:04:09+00:00",
+  "headline_count": 8,
+  "avg_score": 0.087,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Western leaders confront Putin over Ukraine war at Trump’s G20 summit"
+  ]
 }

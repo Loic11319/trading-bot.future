@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-16T04:44:35+00:00",
-  "headline_count": 13,
-  "avg_score": 0.123,
+  "updated_utc": "2026-12-16T15:40:53+00:00",
+  "headline_count": 29,
+  "avg_score": 0.13,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change"
+  ]
 }

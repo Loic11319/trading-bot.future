@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-16T22:46:36+00:00",
-  "headline_count": 34,
-  "avg_score": -0.0,
+  "updated_utc": "2026-12-17T02:58:08+00:00",
+  "headline_count": 27,
+  "avg_score": -0.082,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Europe’s major central banks poised to follow the Fed with year-end rate hikes"
+  ]
 }

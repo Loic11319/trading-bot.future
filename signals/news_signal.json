@@ -1,8 +1,12 @@
 {
-  "updated_utc": "2026-12-17T09:25:52+00:00",
-  "headline_count": 7,
-  "avg_score": -0.043,
+  "updated_utc": "2026-12-17T15:57:21+00:00",
+  "headline_count": 33,
+  "avg_score": 0.071,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "European Central Bank follows Fed with rate hike after surprise UK hold"
+  ]
 }

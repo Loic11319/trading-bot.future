@@ -1,8 +1,11 @@
 {
-  "updated_utc": "2026-12-18T10:16:45+00:00",
-  "headline_count": 9,
-  "avg_score": -0.044,
+  "updated_utc": "2026-12-18T16:26:04+00:00",
+  "headline_count": 29,
+  "avg_score": 0.077,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "New York Fed President Williams says AI-driven inflation likely will require higher interest rates"
+  ]
 }

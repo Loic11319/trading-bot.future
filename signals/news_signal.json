@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-20T20:13:32+00:00",
-  "headline_count": 10,
-  "avg_score": -0.05,
+  "updated_utc": "2026-12-21T19:28:31+00:00",
+  "headline_count": 25,
+  "avg_score": 0.055,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
+  ]
 }

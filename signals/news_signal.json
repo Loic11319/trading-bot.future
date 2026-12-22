@@ -1,11 +1,8 @@
 {
-  "updated_utc": "2026-12-22T01:45:23+00:00",
-  "headline_count": 23,
-  "avg_score": 0.05,
+  "updated_utc": "2026-12-22T16:01:49+00:00",
+  "headline_count": 20,
+  "avg_score": 0.143,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

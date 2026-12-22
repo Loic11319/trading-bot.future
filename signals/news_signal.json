@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-22T16:01:49+00:00",
-  "headline_count": 20,
-  "avg_score": 0.143,
+  "updated_utc": "2026-12-22T21:26:37+00:00",
+  "headline_count": 27,
+  "avg_score": -0.034,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Senate Democrat calls Hegseth to testify before Congress on Iran war"
+  ]
 }

@@ -1,10 +1,8 @@
 {
-  "updated_utc": "2026-12-28T03:03:28+00:00",
-  "headline_count": 11,
-  "avg_score": -0.115,
+  "updated_utc": "2026-12-28T11:24:11+00:00",
+  "headline_count": 6,
+  "avg_score": 0.096,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

@@ -1,11 +1,8 @@
 {
-  "updated_utc": "2026-12-29T12:29:07+00:00",
-  "headline_count": 11,
-  "avg_score": -0.03,
+  "updated_utc": "2026-12-29T20:19:58+00:00",
+  "headline_count": 18,
+  "avg_score": -0.072,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "Treasury yields rise as investors await Fed Minutes",
-    "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA"
-  ]
+  "caution": false,
+  "event_headlines": []
 }

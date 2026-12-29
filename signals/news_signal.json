@@ -1,8 +1,11 @@
 {
-  "updated_utc": "2026-12-28T11:24:11+00:00",
-  "headline_count": 6,
-  "avg_score": 0.096,
+  "updated_utc": "2026-12-29T04:00:31+00:00",
+  "headline_count": 9,
+  "avg_score": -0.104,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "The Iran war tested crypto. Here's how Dubai and bitcoin fared"
+  ]
 }

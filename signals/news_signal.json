@@ -1,10 +1,12 @@
 {
-  "updated_utc": "2026-12-30T16:22:36+00:00",
-  "headline_count": 18,
-  "avg_score": 0.003,
+  "updated_utc": "2026-12-30T22:17:16+00:00",
+  "headline_count": 20,
+  "avg_score": -0.121,
   "mood": "neutral",
   "caution": true,
   "event_headlines": [
-    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+    "Fed officials backed more aggressive rate hikes in 2027 after inflation fight ‘stalled’",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "Short-term Treasury yields inch lower as investors assess Fed minutes"
   ]
 }

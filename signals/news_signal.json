@@ -1,8 +1,10 @@
 {
-  "updated_utc": "2026-12-30T01:26:32+00:00",
-  "headline_count": 11,
-  "avg_score": 0.031,
+  "updated_utc": "2026-12-30T08:18:05+00:00",
+  "headline_count": 8,
+  "avg_score": -0.012,
   "mood": "neutral",
-  "caution": false,
-  "event_headlines": []
+  "caution": true,
+  "event_headlines": [
+    "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike"
+  ]
 }

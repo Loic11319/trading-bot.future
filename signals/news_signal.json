@@ -1,10 +1,8 @@
 {
-  "updated_utc": "2027-01-01T03:47:23+00:00",
-  "headline_count": 5,
-  "avg_score": 0.056,
+  "updated_utc": "2027-01-01T19:48:55+00:00",
+  "headline_count": 11,
+  "avg_score": 0.149,
   "mood": "neutral",
-  "caution": true,
-  "event_headlines": [
-    "Trump hikes Canada auto tariffs to 35%"
-  ]
+  "caution": false,
+  "event_headlines": []
 }
